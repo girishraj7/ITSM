@@ -1,0 +1,952 @@
+{
+    "name": "create_a_itsm_app",
+    "label": "Create ITSM Analytics Workspace and Assets",
+    "dominoVariant": "sfdc_internal__UnifiedAnalyticsDominoVariant",
+    "parameters": {},
+    "definition": {
+        "nodes": {
+            "fetch_dataspace": {
+                "graphNodeType": {
+                    "name": "Dataspace"
+                },
+                "parameters": {
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "maxAppCountPerDataspace": 1
+                },
+                "sources": []
+            },
+            "readiness_dim_check_incident": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "IncidentDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.IncidentDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "fetch_dataspace"
+                ]
+            },
+            "template_requirement_incident": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.IncidentDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.IncidentDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.IncidentDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_incident"
+                ]
+            },
+            "readiness_dim_check_problem": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "ProblemDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ProblemDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_incident"
+                ]
+            },
+            "template_requirement_problem": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.ProblemDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ProblemDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ProblemDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_problem"
+                ]
+            },
+            "readiness_dim_check_change_request": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "ChangeRequestDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ChangeRequestDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_problem"
+                ]
+            },
+            "template_requirement_change_request": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.ChangeRequestDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ChangeRequestDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ChangeRequestDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_change_request"
+                ]
+            },
+            "readiness_dim_check_change_request_related_issue": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "ChangeRequestRelatedIssueDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ChangeRequestRelatedIssueDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_change_request"
+                ]
+            },
+            "template_requirement_change_request_related_issue": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.ChangeRequestRelatedIssueDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ChangeRequestRelatedIssueDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ChangeRequestRelatedIssueDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_change_request_related_issue"
+                ]
+            },
+            "readiness_dim_check_knowledge_article_version": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "KnowledgeArticleVersionDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.KnowledgeArticleVersionDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_change_request_related_issue"
+                ]
+            },
+            "readiness_dim_check_knowledge_article": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "KnowledgeArticleDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.KnowledgeArticleDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "readiness_dim_check_knowledge_article_version"
+                ]
+            },
+            "readiness_dim_check_knowledge_article_engagement": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "KnowledgeArticleEngagementDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.KnowledgeArticleEngagementDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "readiness_dim_check_knowledge_article"
+                ]
+            },
+            "readiness_dim_check_linked_knowledge_article": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "LinkedKnowledgeArticleDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.LinkedKnowledgeArticleDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "readiness_dim_check_knowledge_article_engagement"
+                ]
+            },
+            "readiness_dim_check_user": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "UserDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.UserDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "readiness_dim_check_linked_knowledge_article"
+                ]
+            },
+            "template_requirement_user": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.UserDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.UserDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.UserDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_user"
+                ]
+            },
+            "readiness_dim_check_user_group": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "UserGroupDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.UserGroupDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_user"
+                ]
+            },
+            "template_requirement_user_group": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.UserGroupDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.UserGroupDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.UserGroupDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_user_group"
+                ]
+            },
+            "readiness_dim_check_case": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "CaseDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.CaseDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_user_group"
+                ]
+            },
+            "template_requirement_case": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.CaseDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.CaseDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.CaseDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_case"
+                ]
+            },
+            "readiness_dim_check_product": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "ProductDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ProductDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_case"
+                ]
+            },
+            "template_requirement_product": {
+                "graphNodeType": {
+                    "name": "TemplateRequirementEvaluation"
+                },
+                "parameters": {
+                    "expression": "${Readiness.ProductDimCheck >= 0}",
+                    "successMessage": "Congratulations! You have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ProductDMO}] enabled and minimum required fields mapped in your org.",
+                    "failMessage": "Sorry! You don't have [${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.ProductDMO}] enabled or minimum required set of fields mapped in your org. Please make sure  ITSM Data kits are installed and data stream is deployed."
+                },
+                "sources": [
+                    "readiness_dim_check_product"
+                ]
+            },
+            "readiness_dim_check_agent_work": {
+                "graphNodeType": {
+                    "name": "DataCloudRowCountReadiness"
+                },
+                "parameters": {
+                    "name": "ProductDimCheck",
+                    "dataspace": "${Variables.dataSpaceApiName}",
+                    "object": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : App.Dataspace.PrefixWithUnderscore)}${Variables.AgentWorkDMO}",
+                    "filters": [
+                        {
+                            "field": "${Variables.isTest ? '' : (Variables.dataSpaceApiName == Variables.defaultDataspace ? Variables.ssotPrefix : '')}${Variables.idField}",
+                            "operator": "NotEqual",
+                            "value": ""
+                        }
+                    ],
+                    "valueOnError": -1
+                },
+                "sources": [
+                    "template_requirement_product"
+                ]
+            },
+            "upsert_itsm_workspace": {
+                "graphNodeType": {
+                    "name": "WorkspaceUpsert"
+                },
+                "parameters": {
+                    "name": "ITSMAnalytics",
+                    "label": "ITSM Analytics",
+                    "file": "workspaces/ITSMAnalytics.json",
+                    "assets": [
+                        {
+                            "name": "ITSMAnalyticsSemanticModel",
+                            "assetType": "SemanticModel",
+                            "usageType": "Referenced"
+                        }
+                    ]
+                },
+                "sources": [
+                    "readiness_dim_check_agent_work"
+                ]
+            },
+            "upsert_itsm_sdm": {
+                "graphNodeType": {
+                    "name": "SemanticModelUpsert"
+                },
+                "parameters": {
+                    "name": "ITSMAnalyticsSemanticModel",
+                    "label": "ITSM Analytics Semantic Model",
+                    "file": "sdms/ITSMAnalyticsSemanticModel.json"
+                },
+                "sources": [
+                    "upsert_itsm_workspace"
+                ]
+            },
+            "upsert_visualization_Incidents_Per_Employee": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incidents_Per_Employee",
+                    "label": "Incidents Per Employee",
+                    "file": "visualizations/Incidents_Per_Employee.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Human_Agent_Trend": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Human_Agent_Trend",
+                    "label": "Human Agent Trend",
+                    "file": "visualizations/Human_Agent_Trend.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Service_Requests": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Service_Requests",
+                    "label": "Human Agent Trend",
+                    "file": "visualizations/Service_Requests.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Total_Incident_Count": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Total_Incident_Count",
+                    "label": "Total Incident Count",
+                    "file": "visualizations/Total_Incident_Count.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Incidents_Per_Human_Agent_Trend": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incidents_Per_Human_Agent_Trend",
+                    "label": "Incident Per Human Agent Trend",
+                    "file": "visualizations/Incidents_Per_Human_Agent_Trend.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Service_Requests_Per_Employee": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Service_Requests_Per_Employee",
+                    "label": "Service Requests Per Employee",
+                    "file": "visualizations/Service_Requests_Per_Employee.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Change_Count_Trend": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Change_Count_Trend",
+                    "label": "Change Count Trend",
+                    "file": "visualizations/Change_Count_Trend.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Problem_and_Change_Count": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Problem_and_Change_Count",
+                    "label": "Problem and Change Count",
+                    "file": "visualizations/Problem_and_Change_Count.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Change_Implementation_Status": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Change_Implementation_Status",
+                    "label": "Change Implementation Status",
+                    "file": "visualizations/Change_Implementation_Status.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Open_vs_Close_Change": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Open_vs_Close_Change",
+                    "label": "Open vs Close Change",
+                    "file": "visualizations/Open_vs_Close_Change.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Distribution_by_Risk_Level": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Distribution_by_Risk_Level",
+                    "label": "Distribution by Risk Level",
+                    "file": "visualizations/Distribution_by_Risk_Level.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Change_Pipeline_by_Type": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Change_Pipeline_by_Type",
+                    "label": "Change Pipeline by Type",
+                    "file": "visualizations/Change_Pipeline_by_Type.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Change_List_Table": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Change_List_Table",
+                    "label": "Change List Table",
+                    "file": "visualizations/Change_List_Table.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Distribution_by_Priority": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Distribution_by_Priority",
+                    "label": "Distribution by Priority",
+                    "file": "visualizations/Distribution_by_Priority.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Incidents_by_Category": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incidents_by_Category",
+                    "label": "Incidents By Category",
+                    "file": "visualizations/Incidents_by_Category.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Incident_Distribution_by_Priority": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incident_Distribution_by_Priority",
+                    "label": "Incident Distribution By Priority",
+                    "file": "visualizations/Incident_Distribution_by_Priority.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_SLA_Breach": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "SLA_Breach",
+                    "label": "Sla Breach",
+                    "file": "visualizations/SLA_Breach.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Mean_Time_to_Resolve": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Mean_Time_to_Resolve",
+                    "label": "Mean Time To Resolve",
+                    "file": "visualizations/Mean_Time_to_Resolve.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_CSAT": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "CSAT",
+                    "label": "Csat",
+                    "file": "visualizations/CSAT.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Incidents_by_Status": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incidents_by_Status",
+                    "label": "Incidents By Status",
+                    "file": "visualizations/Incidents_by_Status.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Unassigned_Incidents_by_Priority": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Unassigned_Incidents_by_Priority",
+                    "label": "Unassigned Incidents By Priority",
+                    "file": "visualizations/Unassigned_Incidents_by_Priority.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Incidents_Closed": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incidents_Closed",
+                    "label": "Incidents Closed",
+                    "file": "visualizations/Incidents_Closed.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Team_Details": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Team_Details",
+                    "label": "Team Details",
+                    "file": "visualizations/Team_Details.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Incident_List_Table": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Incident_List_Table",
+                    "label": "Incident List Table",
+                    "file": "visualizations/Incident_List_Table.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Member_Details": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Member_Details",
+                    "label": "Member Details",
+                    "file": "visualizations/Member_Details.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Team_Details_without_CSAT": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Team_Details_without_CSAT",
+                    "label": "Team Details without CSAT",
+                    "file": "visualizations/Team_Details_without_CSAT.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_visualization_Member_Details_Without_CSAT": {
+                "graphNodeType": {
+                    "name": "VisualizationUpsert"
+                },
+                "parameters": {
+                    "name": "Member_Details_Without_CSAT",
+                    "label": "Member Details Without CSAT",
+                    "file": "visualizations/Member_Details_Without_CSAT.json",
+                    "capabilities": {
+                        "editLocked": "true"
+                    }
+                },
+                "sources": [
+                    "upsert_itsm_sdm"
+                ]
+            },
+            "upsert_dashboard_ITLeaderDashboard": {
+                "graphNodeType": {
+                    "name": "DashboardUpsert"
+                },
+                "parameters": {
+                    "name": "ITLeaderDashboard",
+                    "label": "IT Leader Dashboard",
+                    "file": "dashboards/ITLeaderDashboard.json"
+                },
+                "sources": [
+                    "upsert_visualization_Member_Details_Without_CSAT"
+                ]
+            },
+            "upsert_dashboard_CaseManagementAnalytics": {
+                "graphNodeType": {
+                    "name": "DashboardUpsert"
+                },
+                "parameters": {
+                    "name": "CaseManagementAnalytics",
+                    "label": "Case Management Analytics",
+                    "file": "dashboards/CaseManagementAnalytics.json"
+                },
+                "sources": [
+                    "upsert_dashboard_ITLeaderDashboard"
+                ]
+            },
+            "upsert_dashboard_ChangeAnalytics": {
+                "graphNodeType": {
+                    "name": "DashboardUpsert"
+                },
+                "parameters": {
+                    "name": "ChangeAnalytics",
+                    "label": "Change Analytics",
+                    "file": "dashboards/ChangeAnalytics.json"
+                },
+                "sources": [
+                    "upsert_dashboard_CaseManagementAnalytics"
+                ]
+            },
+            "upsert_dashboard_IncidentAnalytics": {
+                "graphNodeType": {
+                    "name": "DashboardUpsert"
+                },
+                "parameters": {
+                    "name": "IncidentAnalytics",
+                    "label": "Incident Analytics",
+                    "file": "dashboards/IncidentAnalytics.json"
+                },
+                "sources": [
+                    "upsert_dashboard_ChangeAnalytics"
+                ]
+            },
+            "upsert_dashboard_ITSMKnowledgeAnalytics": {
+                "graphNodeType": {
+                    "name": "DashboardUpsert"
+                },
+                "parameters": {
+                    "name": "ITSMKnowledgeAnalytics",
+                    "label": "ITSM Knowledge Analytics",
+                    "file": "dashboards/ITSMKnowledgeAnalytics.json"
+                },
+                "sources": [
+                    "upsert_dashboard_IncidentAnalytics"
+                ]
+            },
+            "upsert_dashboard_OmniChannelAnalytics": {
+                "graphNodeType": {
+                    "name": "DashboardUpsert"
+                },
+                "parameters": {
+                    "name": "OmniChannelAnalytics",
+                    "label": "Omni Channel Analytics",
+                    "file": "dashboards/OmniChannelAnalytics.json"
+                },
+                "sources": [
+                    "upsert_dashboard_ITSMKnowledgeAnalytics"
+                ]
+            },
+            "send_email": {
+                "graphNodeType": {
+                    "name": "SendEmail"
+                },
+                "parameters": {
+                    "subject": "App Complete",
+                    "file": "emails/email.text"
+                },
+                "sources": [
+                    "upsert_dashboard_OmniChannelAnalytics"
+                ]
+            }
+        }
+    }
+}

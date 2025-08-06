@@ -1,0 +1,205 @@
+{
+    "dataSource": {
+        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+        "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+        "type": "SemanticModel"
+    },
+    "fields": {
+        "F2": {
+            "displayCategory": "Discrete",
+            "fieldName": "Case_Number",
+            "objectName": "Case",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F3": {
+            "displayCategory": "Discrete",
+            "fieldName": "Subject",
+            "objectName": "Case",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F4": {
+            "displayCategory": "Discrete",
+            "fieldName": "Created_Date",
+            "function": "Mdy",
+            "objectName": "Case",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F5": {
+            "displayCategory": "Discrete",
+            "fieldName": "Case_Status",
+            "objectName": "Case",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F6": {
+            "displayCategory": "Discrete",
+            "fieldName": "Case_Priority",
+            "objectName": "Case",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F7": {
+            "displayCategory": "Discrete",
+            "fieldName": "Avg_Time_to_Close_Hours_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F8": {
+            "displayCategory": "Discrete",
+            "fieldName": "Case_Id",
+            "objectName": "Case",
+            "role": "Dimension",
+            "type": "Field"
+        }
+    },
+    "interactions": [],
+    "label": "Case Details Table New",
+    "view": {
+        "label": "default",
+        "name": "Case_Details_Table_New_default",
+        "viewSpecification": {
+            "filters": [],
+            "sortOrders": {
+                "columns": [],
+                "fields": {},
+                "rows": []
+            }
+        }
+    },
+    "visualSpecification": {
+        "columns": [],
+        "forecasts": {},
+        "legends": {},
+        "marks": {
+            "ALL": {
+                "encodings": [],
+                "isAutomatic": false,
+                "stack": {
+                    "isAutomatic": true,
+                    "isStacked": false
+                },
+                "type": "Text"
+            }
+        },
+        "measureValues": [],
+        "mode": "Table",
+        "referenceLines": {},
+        "rows": [
+            "F8",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7"
+        ],
+        "style": {
+            "axis": {},
+            "fieldLabels": {
+                "columns": {
+                    "showLabels": true
+                },
+                "rows": {
+                    "showLabels": true
+                }
+            },
+            "fit": "RowHeadersWidth",
+            "headers": {
+                "F6": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F7": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F8": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F2": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F3": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F4": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F5": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                }
+            },
+            "marks": {
+                "ALL": {
+                    "color": {
+                        "color": ""
+                    },
+                    "label": {
+                        "canOverlapLabels": false,
+                        "marksToLabel": {
+                            "type": "All"
+                        },
+                        "showMarkLabels": false
+                    },
+                    "range": {
+                        "reverse": true
+                    }
+                }
+            },
+            "panes": {
+                "F7": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                }
+            },
+            "referenceLines": {},
+            "showDataPlaceholder": false,
+            "title": {
+                "isVisible": true
+            }
+        }
+    },
+    "workspace": {
+       "name": "${App.Workspaces.ITSMAnalytics.Name}"
+    }
+}

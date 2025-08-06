@@ -1,0 +1,259 @@
+{
+    "dataSource": {
+        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+        "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+        "type": "SemanticModel"
+    },
+    "fields": {
+        "F2": {
+            "displayCategory": "Discrete",
+            "fieldName": "Full_Name",
+            "objectName": "User",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F3": {
+            "displayCategory": "Continuous",
+            "fieldName": "Agent_Dynamic_Stack_Measure_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F4": {
+            "displayCategory": "Continuous",
+            "fieldName": "Agent_Dynamic_Stack_Measure_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F7": {
+            "displayCategory": "Discrete",
+            "fieldName": "Name",
+            "objectName": "Service_Presence_Status",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F8": {
+            "displayCategory": "Continuous",
+            "fieldName": "Agent_Dynamic_Stack_Measure_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F9": {
+            "displayCategory": "Continuous",
+            "fieldName": "Total_Work_Items_Human_Agent_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F11": {
+            "displayCategory": "Continuous",
+            "fieldName": "Status_Duration_hrs_clc",
+            "role": "Dimension",
+            "type": "Field"
+        }
+    },
+    "interactions": [],
+    "label": "Agent Performance Stack Chart New",
+    "view": {
+        "label": "default",
+        "name": "Agent_Performance_Stack_Chart_New_default",
+        "viewSpecification": {
+            "filters": [
+                {
+                    "fieldKey": "F11",
+                    "filterInfos": [
+                        {
+                            "nullType": "NonNull",
+                            "type": "Nulls"
+                        }
+                    ],
+                    "isContext": false
+                },
+                {
+                    "fieldKey": "F9",
+                    "filterInfos": [
+                        {
+                            "nullType": "NonNull",
+                            "type": "Nulls"
+                        }
+                    ],
+                    "isContext": false
+                }
+            ],
+            "sortOrders": {
+                "columns": [],
+                "fields": {
+                    "F2": {
+                        "byField": "F4",
+                        "order": "Descending",
+                        "type": "Field"
+                    }
+                },
+                "rows": []
+            }
+        }
+    },
+    "visualSpecification": {
+        "columns": [
+            "F3"
+        ],
+        "forecasts": {},
+        "legends": {
+            "F7": {
+                "isVisible": true,
+                "position": "Right",
+                "title": {
+                    "isVisible": true
+                }
+            }
+        },
+        "marks": {
+            "ALL": {
+                "encodings": [
+                    {
+                        "fieldKey": "F7",
+                        "type": "Color"
+                    },
+                    {
+                        "fieldKey": "F8",
+                        "type": "Label"
+                    }
+                ],
+                "isAutomatic": true,
+                "stack": {
+                    "isAutomatic": true,
+                    "isStacked": true
+                },
+                "type": "Bar"
+            }
+        },
+        "measureValues": [],
+        "mode": "Visualization",
+        "referenceLines": {},
+        "rows": [
+            "F2"
+        ],
+        "style": {
+            "axis": {
+                "F3": {
+                    "isVisible": true,
+                    "range": {
+                        "includeZero": true,
+                        "type": "Auto"
+                    },
+                    "scale": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "NumberShort"
+                            }
+                        }
+                    },
+                    "ticks": {
+                        "majorTicks": {
+                            "type": "Auto"
+                        },
+                        "minorTicks": {
+                            "type": "Auto"
+                        }
+                    }
+                }
+            },
+            "fieldLabels": {
+                "columns": {
+                    "showLabels": true
+                },
+                "rows": {
+                    "showLabels": true
+                }
+            },
+            "fit": "Standard",
+            "headers": {
+                "F2": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                }
+            },
+            "marks": {
+                "ALL": {
+                    "color": {
+                        "color": ""
+                    },
+                    "label": {
+                        "canOverlapLabels": false,
+                        "marksToLabel": {
+                            "type": "All"
+                        },
+                        "showMarkLabels": true
+                    },
+                    "range": {
+                        "reverse": true
+                    }
+                }
+            },
+            "panes": {
+                "F8": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                },
+                "F9": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                },
+                "F3": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                }
+            },
+            "referenceLines": {},
+            "showDataPlaceholder": false,
+            "title": {
+                "isVisible": true
+            }
+        }
+    },
+    "workspace": {
+       "name": "${App.Workspaces.ITSMAnalytics.Name}"
+    }
+}

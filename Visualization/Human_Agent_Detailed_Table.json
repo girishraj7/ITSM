@@ -1,0 +1,338 @@
+{
+    "dataSource": {
+        "id": "2SMUA000000Dj684AC",
+        "name": "Extended_Service_Insights_SDM35",
+        "type": "SemanticModel"
+    },
+    "fields": {
+        "F1": {
+            "displayCategory": "Discrete",
+            "fieldName": "Agent_Work_Id",
+            "objectName": "Agent_Work",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F2": {
+            "displayCategory": "Discrete",
+            "fieldName": "Related_To_Object",
+            "objectName": "Agent_Work",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F3": {
+            "displayCategory": "Discrete",
+            "fieldName": "Agent_Work_Status",
+            "objectName": "Agent_Work",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F4": {
+            "displayCategory": "Discrete",
+            "fieldName": "Request_DateTime",
+            "function": "Mdy",
+            "objectName": "Agent_Work",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F10": {
+            "displayCategory": "Discrete",
+            "fieldName": "Name",
+            "objectName": "Agent_Work",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F11": {
+            "displayCategory": "Discrete",
+            "fieldName": "Full_Name",
+            "objectName": "User",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F13": {
+            "displayCategory": "Discrete",
+            "fieldName": "Cost_To_Serve_SI_clc",
+            "function": "Sum",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F14": {
+            "displayCategory": "Discrete",
+            "fieldName": "Active_Time_Minutes_SI_clc",
+            "function": "Sum",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F15": {
+            "displayCategory": "Discrete",
+            "fieldName": "Avg_Handle_Time_Minutes_SI_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F16": {
+            "displayCategory": "Discrete",
+            "fieldName": "Speed_To_Answer_Minutes_SI_clc",
+            "function": "Sum",
+            "role": "Measure",
+            "type": "Field"
+        }
+    },
+    "interactions": [],
+    "label": "Omni \u2013 Detailed Table",
+    "templateSource": {
+        "assetName": "Omni_Detailed_Table",
+        "name": "Service_Insights_256_20250725"
+    },
+    "view": {
+        "label": "default",
+        "name": "Omni_Detailed_Table12_default",
+        "viewSpecification": {
+            "filters": [],
+            "sortOrders": {
+                "columns": [],
+                "fields": {},
+                "rows": []
+            }
+        }
+    },
+    "visualSpecification": {
+        "columns": [],
+        "forecasts": {},
+        "legends": {},
+        "marks": {
+            "ALL": {
+                "encodings": [],
+                "isAutomatic": false,
+                "stack": {
+                    "isAutomatic": true,
+                    "isStacked": false
+                },
+                "type": "Text"
+            }
+        },
+        "measureValues": [],
+        "mode": "Visualization",
+        "referenceLines": {},
+        "rows": [
+            "F1",
+            "F10",
+            "F11",
+            "F2",
+            "F3",
+            "F4",
+            "F15",
+            "F14",
+            "F16",
+            "F13"
+        ],
+        "style": {
+            "axis": {},
+            "fieldLabels": {
+                "columns": {
+                    "showLabels": true
+                },
+                "rows": {
+                    "showLabels": true
+                }
+            },
+            "fit": "Standard",
+            "headers": {
+                "F10": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F11": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F14": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F13": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F16": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F1": {
+                    "hiddenValues": [],
+                    "isVisible": false,
+                    "showMissingValues": false
+                },
+                "F15": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F2": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F3": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F4": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                }
+            },
+            "marks": {
+                "ALL": {
+                    "color": {
+                        "color": ""
+                    },
+                    "isAutomaticSize": true,
+                    "label": {
+                        "canOverlapLabels": false,
+                        "marksToLabel": {
+                            "type": "All"
+                        },
+                        "showMarkLabels": true
+                    },
+                    "range": {
+                        "reverse": false
+                    },
+                    "size": {
+                        "isAutomatic": true,
+                        "type": "Pixel",
+                        "value": 12
+                    }
+                }
+            },
+            "panes": {
+                "F14": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                },
+                "F13": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                },
+                "F16": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                },
+                "F15": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                }
+            },
+            "referenceLines": {},
+            "showDataPlaceholder": false,
+            "title": {
+                "isVisible": true
+            }
+        }
+    },
+    "workspace": {
+        "name": "Service_Insights_256_20250725"
+    }
+}

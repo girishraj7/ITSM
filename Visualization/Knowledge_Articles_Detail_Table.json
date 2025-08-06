@@ -1,0 +1,273 @@
+{
+    "dataSource": {
+        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+        "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+        "type": "SemanticModel"
+    },
+    "fields": {
+        "F1": {
+            "displayCategory": "Discrete",
+            "fieldName": "Article_Number",
+            "objectName": "Knowledge_Article",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F2": {
+            "displayCategory": "Discrete",
+            "fieldName": "Total_Article_Views_clc",
+            "function": "CountD",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F3": {
+            "displayCategory": "Discrete",
+            "fieldName": "Name",
+            "objectName": "Knowledge_Article_Version",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F4": {
+            "displayCategory": "Discrete",
+            "fieldName": "Total_Unique_viewers_clc",
+            "function": "UserAgg",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F5": {
+            "displayCategory": "Discrete",
+            "fieldName": "Knowledge_Article_Id",
+            "objectName": "Knowledge_Article",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F6": {
+            "displayCategory": "Discrete",
+            "fieldName": "Language",
+            "objectName": "Knowledge_Article_Version",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F7": {
+            "displayCategory": "Discrete",
+            "fieldName": "Created_Date",
+            "function": "Mdy",
+            "objectName": "Knowledge_Article_Version",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F8": {
+            "displayCategory": "Discrete",
+            "fieldName": "Last_Modified_Date",
+            "function": "Mdy",
+            "objectName": "Knowledge_Article_Version",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F10": {
+            "displayCategory": "Discrete",
+            "fieldName": "Version_Number",
+            "objectName": "Knowledge_Article_Version",
+            "role": "Dimension",
+            "type": "Field"
+        }
+    },
+    "interactions": [],
+    "label": "Knowledge Articles Detail Table",
+    "view": {
+        "label": "default",
+        "name": "Knowledge_Articles_Detail_Table1_default",
+        "viewSpecification": {
+            "filters": [],
+            "sortOrders": {
+                "columns": [],
+                "fields": {},
+                "rows": []
+            }
+        }
+    },
+    "visualSpecification": {
+        "columns": [],
+        "forecasts": {},
+        "legends": {},
+        "marks": {
+            "ALL": {
+                "encodings": [],
+                "isAutomatic": false,
+                "stack": {
+                    "isAutomatic": true,
+                    "isStacked": false
+                },
+                "type": "Text"
+            }
+        },
+        "measureValues": [],
+        "mode": "Table",
+        "referenceLines": {},
+        "rows": [
+            "F1",
+            "F3",
+            "F4",
+            "F2",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F10"
+        ],
+        "style": {
+            "axis": {},
+            "fieldLabels": {
+                "columns": {
+                    "showLabels": true
+                },
+                "rows": {
+                    "showLabels": true
+                }
+            },
+            "fit": "RowHeadersWidth",
+            "headers": {
+                "F6": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F7": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F8": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F10": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F1": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F2": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F3": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F4": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    },
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                },
+                "F5": {
+                    "hiddenValues": [],
+                    "isVisible": true,
+                    "showMissingValues": false
+                }
+            },
+            "marks": {
+                "ALL": {
+                    "color": {
+                        "color": ""
+                    },
+                    "label": {
+                        "canOverlapLabels": false,
+                        "marksToLabel": {
+                            "type": "All"
+                        },
+                        "showMarkLabels": false
+                    },
+                    "range": {
+                        "reverse": true
+                    }
+                }
+            },
+            "panes": {
+                "F2": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                },
+                "F4": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                }
+            },
+            "referenceLines": {},
+            "showDataPlaceholder": false,
+            "title": {
+                "isVisible": true
+            }
+        }
+    },
+    "workspace": {
+       "name": "${App.Workspaces.ITSMAnalytics.Name}"
+    }
+}

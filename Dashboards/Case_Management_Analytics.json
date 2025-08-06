@@ -1,0 +1,3093 @@
+{
+    "description": "Case Management Analytics Dashboard",
+    "label": "Case Management Analytics",
+    "name": "CaseManagementAnalytics",
+    "layouts": [
+        {
+            "columnCount": 76,
+            "name": "default",
+            "pages": [
+                {
+                    "label": "Case Volume",
+                    "name": "b958ee22-c1f2-40c2-b247-0a2583057e85",
+                    "widgets": [
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_6",
+                            "row": 1,
+                            "rowspan": 15
+                        },
+                        {
+                            "colspan": 22,
+                            "column": 2,
+                            "name": "text_3",
+                            "row": 2,
+                            "rowspan": 5
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_5",
+                            "row": 8,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 38,
+                            "column": 2,
+                            "name": "text_6",
+                            "row": 11,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_2",
+                            "row": 17,
+                            "rowspan": 33
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 1,
+                            "name": "button_1",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 11,
+                            "name": "button_2",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 73,
+                            "column": 1,
+                            "name": "text_7",
+                            "row": 20,
+                            "rowspan": 1
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "list_7",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "metric_1",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "metric_4",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "metric_8",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "metric_5",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "metric_7",
+                            "row": 26,
+                            "rowspan": 11
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "metric_6",
+                            "row": 38,
+                            "rowspan": 11
+                        },
+                        {
+                            "colspan": 20,
+                            "column": 1,
+                            "name": "text_1",
+                            "row": 51,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 6,
+                            "column": 2,
+                            "name": "button_9",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 9,
+                            "column": 8,
+                            "name": "button_10",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 53,
+                            "column": 21,
+                            "name": "text_10",
+                            "row": 51,
+                            "rowspan": 7
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 73,
+                            "name": "text_13",
+                            "row": 63,
+                            "rowspan": 27
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_14",
+                            "row": 60,
+                            "rowspan": 5
+                        },
+                        {
+                            "colspan": 3,
+                            "column": 38,
+                            "name": "text_15",
+                            "row": 60,
+                            "rowspan": 32
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 1,
+                            "name": "text_8",
+                            "row": 55,
+                            "rowspan": 37
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 74,
+                            "name": "text_9",
+                            "row": 51,
+                            "rowspan": 41
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "text_11",
+                            "row": 92,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "text_16",
+                            "row": 58,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 60,
+                            "name": "text_17",
+                            "row": 60,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_20",
+                            "row": 90,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 33,
+                            "column": 41,
+                            "name": "text_22",
+                            "row": 90,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 37,
+                            "name": "text_24",
+                            "row": 65,
+                            "rowspan": 25
+                        },
+                        {
+                            "colspan": 13,
+                            "column": 60,
+                            "name": "toggle_2",
+                            "row": 63,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_5",
+                            "row": 95,
+                            "rowspan": 35
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_34",
+                            "row": 96,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 4,
+                            "column": 17,
+                            "name": "button_6",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 19,
+                            "column": 41,
+                            "name": "text_26",
+                            "row": 60,
+                            "rowspan": 6
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "list_1",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "list_2",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "list_3",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "list_4",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "visualization_12",
+                            "row": 65,
+                            "rowspan": 25
+                        },
+                        {
+                            "colspan": 32,
+                            "column": 41,
+                            "name": "visualization_3",
+                            "row": 66,
+                            "rowspan": 24
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "visualization_4",
+                            "row": 100,
+                            "rowspan": 28
+                        }
+                    ]
+                },
+                {
+                    "label": "First Contact Resolution",
+                    "name": "7bbc9ccd-126a-4dd5-b589-b6cb0964773a",
+                    "widgets": [
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_6",
+                            "row": 1,
+                            "rowspan": 15
+                        },
+                        {
+                            "colspan": 22,
+                            "column": 2,
+                            "name": "text_3",
+                            "row": 2,
+                            "rowspan": 5
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_5",
+                            "row": 8,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "text_6",
+                            "row": 11,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_2",
+                            "row": 17,
+                            "rowspan": 33
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 1,
+                            "name": "button_1",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 11,
+                            "name": "button_2",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 73,
+                            "column": 1,
+                            "name": "text_7",
+                            "row": 20,
+                            "rowspan": 1
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "list_7",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "metric_1",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "metric_4",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "metric_8",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "metric_5",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "metric_7",
+                            "row": 26,
+                            "rowspan": 11
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "metric_6",
+                            "row": 38,
+                            "rowspan": 11
+                        },
+                        {
+                            "colspan": 20,
+                            "column": 1,
+                            "name": "text_1",
+                            "row": 51,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 53,
+                            "column": 21,
+                            "name": "text_10",
+                            "row": 51,
+                            "rowspan": 7
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "text_16",
+                            "row": 58,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 1,
+                            "name": "text_8",
+                            "row": 55,
+                            "rowspan": 37
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_20",
+                            "row": 90,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 37,
+                            "name": "text_24",
+                            "row": 67,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "text_11",
+                            "row": 92,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 3,
+                            "column": 38,
+                            "name": "text_15",
+                            "row": 60,
+                            "rowspan": 32
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 60,
+                            "name": "text_17",
+                            "row": 60,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 73,
+                            "name": "text_13",
+                            "row": 63,
+                            "rowspan": 27
+                        },
+                        {
+                            "colspan": 13,
+                            "column": 60,
+                            "name": "toggle_2",
+                            "row": 63,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 33,
+                            "column": 41,
+                            "name": "text_22",
+                            "row": 90,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 74,
+                            "name": "text_9",
+                            "row": 51,
+                            "rowspan": 41
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_5",
+                            "row": 95,
+                            "rowspan": 35
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_34",
+                            "row": 96,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 9,
+                            "column": 8,
+                            "name": "button_3",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 6,
+                            "column": 2,
+                            "name": "button_4",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 4,
+                            "column": 17,
+                            "name": "button_7",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_19",
+                            "row": 60,
+                            "rowspan": 7
+                        },
+                        {
+                            "colspan": 19,
+                            "column": 41,
+                            "name": "text_25",
+                            "row": 60,
+                            "rowspan": 6
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "list_1",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "list_2",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "list_3",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "list_4",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "visualization_4",
+                            "row": 100,
+                            "rowspan": 28
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "visualization_6",
+                            "row": 67,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 32,
+                            "column": 41,
+                            "name": "visualization_7",
+                            "row": 66,
+                            "rowspan": 24
+                        }
+                    ]
+                },
+                {
+                    "label": "Escalation",
+                    "name": "a6a8e4ab-db28-413d-8b5f-33b5d57cd2e4",
+                    "widgets": [
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_6",
+                            "row": 1,
+                            "rowspan": 15
+                        },
+                        {
+                            "colspan": 22,
+                            "column": 2,
+                            "name": "text_3",
+                            "row": 2,
+                            "rowspan": 5
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_5",
+                            "row": 8,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "text_6",
+                            "row": 11,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_2",
+                            "row": 17,
+                            "rowspan": 33
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 1,
+                            "name": "button_1",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 11,
+                            "name": "button_2",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 73,
+                            "column": 1,
+                            "name": "text_7",
+                            "row": 20,
+                            "rowspan": 1
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "list_7",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "metric_1",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "metric_4",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "metric_8",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "metric_5",
+                            "row": 26,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "metric_7",
+                            "row": 26,
+                            "rowspan": 11
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "metric_6",
+                            "row": 38,
+                            "rowspan": 11
+                        },
+                        {
+                            "colspan": 20,
+                            "column": 1,
+                            "name": "text_1",
+                            "row": 51,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 53,
+                            "column": 21,
+                            "name": "text_10",
+                            "row": 51,
+                            "rowspan": 7
+                        },
+                        {
+                            "colspan": 9,
+                            "column": 8,
+                            "name": "button_10",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 4,
+                            "column": 17,
+                            "name": "button_11",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "text_16",
+                            "row": 58,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 1,
+                            "name": "text_8",
+                            "row": 55,
+                            "rowspan": 37
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_20",
+                            "row": 90,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 37,
+                            "name": "text_24",
+                            "row": 67,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "text_11",
+                            "row": 92,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 3,
+                            "column": 38,
+                            "name": "text_15",
+                            "row": 60,
+                            "rowspan": 32
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 60,
+                            "name": "text_17",
+                            "row": 60,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 73,
+                            "name": "text_13",
+                            "row": 63,
+                            "rowspan": 27
+                        },
+                        {
+                            "colspan": 13,
+                            "column": 60,
+                            "name": "toggle_2",
+                            "row": 63,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 33,
+                            "column": 41,
+                            "name": "text_22",
+                            "row": 90,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 74,
+                            "name": "text_9",
+                            "row": 51,
+                            "rowspan": 41
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_5",
+                            "row": 95,
+                            "rowspan": 35
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_34",
+                            "row": 96,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 6,
+                            "column": 2,
+                            "name": "button_5",
+                            "row": 55,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_21",
+                            "row": 60,
+                            "rowspan": 7
+                        },
+                        {
+                            "colspan": 19,
+                            "column": 41,
+                            "name": "text_23",
+                            "row": 60,
+                            "rowspan": 6
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "list_1",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "list_2",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "list_3",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "list_4",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "visualization_4",
+                            "row": 100,
+                            "rowspan": 28
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "visualization_8",
+                            "row": 67,
+                            "rowspan": 23
+                        },
+                        {
+                            "colspan": 32,
+                            "column": 41,
+                            "name": "visualization_9",
+                            "row": 66,
+                            "rowspan": 24
+                        }
+                    ]
+                },
+                {
+                    "label": "Case CSAT Analysis",
+                    "name": "05628b2c-e9b1-4187-8db5-6481d8e6163b",
+                    "widgets": [
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_6",
+                            "row": 1,
+                            "rowspan": 15
+                        },
+                        {
+                            "colspan": 22,
+                            "column": 2,
+                            "name": "text_3",
+                            "row": 2,
+                            "rowspan": 5
+                        },
+                        {
+                            "colspan": 36,
+                            "column": 2,
+                            "name": "text_5",
+                            "row": 8,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "text_6",
+                            "row": 11,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_1",
+                            "row": 17,
+                            "rowspan": 10
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 1,
+                            "name": "button_8",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 10,
+                            "column": 11,
+                            "name": "button_12",
+                            "row": 17,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 73,
+                            "column": 1,
+                            "name": "text_2",
+                            "row": 20,
+                            "rowspan": 1
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_3",
+                            "row": 27,
+                            "rowspan": 36
+                        },
+                        {
+                            "colspan": 23,
+                            "column": 29,
+                            "name": "text_12",
+                            "row": 31,
+                            "rowspan": 8
+                        },
+                        {
+                            "colspan": 22,
+                            "column": 52,
+                            "name": "text_17",
+                            "row": 31,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 20,
+                            "column": 52,
+                            "name": "toggle_2",
+                            "row": 33,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 45,
+                            "column": 29,
+                            "name": "text_22",
+                            "row": 60,
+                            "rowspan": 1
+                        },
+                        {
+                            "colspan": 1,
+                            "column": 73,
+                            "name": "text_13",
+                            "row": 33,
+                            "rowspan": 27
+                        },
+                        {
+                            "colspan": 25,
+                            "column": 2,
+                            "name": "metric_13",
+                            "row": 31,
+                            "rowspan": 30
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_4",
+                            "row": 64,
+                            "rowspan": 33
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_18",
+                            "row": 65,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_27",
+                            "row": 27,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 1,
+                            "name": "list_1",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 16,
+                            "name": "list_2",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 31,
+                            "name": "list_3",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 46,
+                            "name": "list_4",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 14,
+                            "column": 61,
+                            "name": "list_7",
+                            "row": 21,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 44,
+                            "column": 29,
+                            "name": "visualization_1",
+                            "row": 39,
+                            "rowspan": 21
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "visualization_10",
+                            "row": 68,
+                            "rowspan": 27
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 39,
+                            "name": "visualization_11",
+                            "row": 68,
+                            "rowspan": 27
+                        }
+                    ]
+                }
+            ],
+            "rowHeight": 12,
+            "style": {
+                "backgroundColor": "#F2F2F2",
+                "cellSpacingX": 0,
+                "cellSpacingY": 0,
+                "gutterColor": "#ffffff"
+            }
+        }
+    ],
+    "style": {
+        "widgetStyle": {
+            "backgroundColor": "#ffffff",
+            "borderColor": "#cccccc",
+            "borderEdges": [],
+            "borderRadius": 0,
+            "borderWidth": 1
+        }
+    },
+    "widgets": {
+        "visualization_1": {
+            "actions": [],
+            "name": "visualization_1",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_CSAT_Score_Trendline.Id}",
+                "name": "${App.Visualizations.Case_CSAT_Score_Trendline.Name}"
+            },
+            "type": "visualization"
+        },
+        "text_18": {
+            "actions": [],
+            "name": "text_18",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "16px"
+                        },
+                        "insert": "Data Explorer"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "text_17": {
+            "actions": [],
+            "name": "text_17",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "top",
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_19": {
+            "actions": [],
+            "name": "text_19",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "First Contact Resolution by Origin"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top",
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "visualization_8": {
+            "actions": [],
+            "name": "visualization_8",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Escalation_by_Case_Origin.Id}",
+                "name": "${App.Visualizations.Case_Escalation_by_Case_Origin.Name}"
+            },
+            "type": "visualization"
+        },
+        "text_14": {
+            "actions": [],
+            "name": "text_14",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "size": "16px"
+                        },
+                        "insert": "  "
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "Case Volume by Origin"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top",
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "visualization_7": {
+            "actions": [],
+            "name": "visualization_7",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.First_Contact_Resolution_Trendline_New.Id}",
+                "name": "${App.Visualizations.First_Contact_Resolution_Trendline_New.Name}"
+            },
+            "type": "visualization"
+        },
+        "text_13": {
+            "actions": [],
+            "name": "text_13",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_16": {
+            "actions": [],
+            "name": "text_16",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "visualization_9": {
+            "actions": [],
+            "name": "visualization_9",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Escalations_Trendline.Id}",
+                "name": "${App.Visualizations.Case_Escalations_Trendline.Name}"
+            },
+            "type": "visualization"
+        },
+        "text_15": {
+            "actions": [],
+            "name": "text_15",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#FFFFFF",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "visualization_4": {
+            "actions": [],
+            "name": "visualization_4",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Details_Table.Id}",
+                "name": "${App.Visualizations.Case_Details_Table.Name}"
+            },
+            "type": "visualization"
+        },
+        "text_10": {
+            "actions": [],
+            "name": "text_10",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#ffffff",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "visualization_3": {
+            "actions": [],
+            "name": "visualization_3",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Volume_Trendline.Id}",
+                "name": "${App.Visualizations.Case_Volume_Trendline.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_6": {
+            "actions": [],
+            "name": "visualization_6",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.First_Contact_Resolution_by_Origin.Id}",
+                "name": "${App.Visualizations.First_Contact_Resolution_by_Origin.Name}"
+            },
+            "type": "visualization"
+        },
+        "text_12": {
+            "actions": [],
+            "name": "text_12",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "Case Satisfaction Trendline"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_11": {
+            "actions": [],
+            "name": "text_11",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "button_2": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "05628b2c-e9b1-4187-8db5-6481d8e6163b",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_2",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Case CSAT Analysis",
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#747474",
+                    "borderEdges": [],
+                    "borderRadius": 4,
+                    "borderWidth": 1,
+                    "fontColor": "#000",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "button_1": {
+            "actions": [],
+            "name": "button_1",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Overall Analytics",
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#5293F4",
+                    "borderEdges": [
+                        "bottom"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#0176D3",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "button_4": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "b958ee22-c1f2-40c2-b247-0a2583057e85",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_4",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Case Volume",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#181818",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "container_1": {
+            "actions": [],
+            "name": "container_1",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "button_3": {
+            "actions": [],
+            "name": "button_3",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "First Contact Resolution",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [
+                        "bottom"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#0176D3",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "container_2": {
+            "actions": [],
+            "name": "container_2",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "container_3": {
+            "actions": [],
+            "name": "container_3",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "container_4": {
+            "actions": [],
+            "name": "container_4",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "container_5": {
+            "actions": [],
+            "name": "container_5",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "container_6": {
+            "actions": [],
+            "name": "container_6",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#FAFCFF",
+                    "borderColor": "#F8FBFF",
+                    "borderEdges": [],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "list_2": {
+            "actions": [],
+            "label": "Queue",
+            "name": "list_2",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Alias",
+                    "objectName": "User_Group",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_3": {
+            "actions": [],
+            "name": "text_3",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "42px"
+                        },
+                        "insert": "Case Analytics"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#FAFCFF",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_1": {
+            "actions": [],
+            "label": "Date Time",
+            "name": "list_1",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "DateTime",
+                    "fieldName": "DateDimSQLSDO_Date_Time_SQL",
+                    "objectName": "DateDimSQL",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "button_9": {
+            "actions": [],
+            "name": "button_9",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Case Volume",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [
+                        "bottom"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#0176D3",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "text_2": {
+            "actions": [],
+            "name": "text_2",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#CDCDCD",
+                    "borderEdges": [
+                        "top"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_4": {
+            "actions": [],
+            "label": "Case Priority",
+            "name": "list_4",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Case_Priority",
+                    "objectName": "Case",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_5": {
+            "actions": [],
+            "name": "text_5",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Heads up. Your current Total Escalated Cases is trending "
+                    },
+                    {
+                        "attributes": {
+                            "size": "20px"
+                        },
+                        "insert": {
+                            "token": {
+                                "name": "token_0",
+                                "label": "Escalated_Cases_diff_Emotion_Text_clc"
+                            }
+                        }
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#FAFCFF",
+                    "borderColor": "#FAFCFF",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2
+                }
+            },
+            "type": "text"
+        },
+        "list_3": {
+            "actions": [],
+            "label": "Case Origin",
+            "name": "list_3",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Case_Creation_Channel",
+                    "objectName": "Case",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "button_6": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "a6a8e4ab-db28-413d-8b5f-33b5d57cd2e4",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_6",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Escalation",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#181818",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "text_7": {
+            "actions": [],
+            "name": "text_7",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#CDCDCD",
+                    "borderEdges": [
+                        "top"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "button_5": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "b958ee22-c1f2-40c2-b247-0a2583057e85",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_5",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Case Volume",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#181818",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "text_6": {
+            "actions": [],
+            "dynamicTokens": {
+                "token_0": {
+                    "id": "1UBUA00000005Kf4AI",
+                    "label": "Escalated_Cases_diff_Direction_Text_clc",
+                    "name": "token_0",
+                    "source": {
+                        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                    },
+                    "tokenSpec": {
+                        "fieldType": "Dimension",
+                        "fieldName": "Escalated_Cases_diff_Direction_Text_clc",
+                        "noFilterValue": "NA",
+                        "noResultValue": "NA"
+                    },
+                    "type": "query"
+                }
+            },
+            "name": "text_6",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": "Total Escalated Cases have "
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": {
+                            "token": {
+                                "name": "token_0",
+                                "label": "Escalated_Cases_diff_Direction_Text_clc"
+                            }
+                        }
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": "  by "
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": {
+                            "token": {
+                                "name": "token_0",
+                                "label": "UserAgg(Escalated_Cases_diff_Banner_clc)"
+                            }
+                        }
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": " compared to last month."
+                    },
+                    {
+                        "insert": "\n\n\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#FAFCFF",
+                    "borderColor": "#CA0F0F",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2
+                }
+            },
+            "type": "text"
+        },
+        "button_8": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "b958ee22-c1f2-40c2-b247-0a2583057e85",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_8",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Overall Analytics",
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#5293F4",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1,
+                    "fontColor": "#000",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "text_9": {
+            "actions": [],
+            "name": "text_9",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_7": {
+            "actions": [],
+            "label": "Case Closure Reason",
+            "name": "list_7",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Case_Closure_Reason",
+                    "objectName": "Case",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "button_7": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "a6a8e4ab-db28-413d-8b5f-33b5d57cd2e4",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_7",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Escalation",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#181818",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "text_8": {
+            "actions": [],
+            "name": "text_8",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "text_1": {
+            "actions": [],
+            "name": "text_1",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "size": "20px"
+                        },
+                        "insert": "Data Explorer"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_34": {
+            "actions": [],
+            "name": "text_34",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "20px"
+                        },
+                        "insert": "Case Details"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "metric_13": {
+            "actions": [],
+            "name": "metric_13",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 4,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Avg_Case_CSAT_Score_mtc"
+            },
+            "type": "metric"
+        },
+        "text_25": {
+            "actions": [],
+            "name": "text_25",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "First Contact Resolution Trendline"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_24": {
+            "actions": [],
+            "name": "text_24",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_27": {
+            "actions": [],
+            "name": "text_27",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Overall Metrics"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "text_26": {
+            "actions": [],
+            "name": "text_26",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "Case Volume Trendline"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_21": {
+            "actions": [],
+            "name": "text_21",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "size": "16px"
+                        },
+                        "insert": "  "
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "Escalations by Case Origin"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top",
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_20": {
+            "actions": [],
+            "name": "text_20",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "right",
+                        "bottom"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_23": {
+            "actions": [],
+            "name": "text_23",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    },
+                    {
+                        "attributes": {
+                            "color": "#03234d",
+                            "size": "16px"
+                        },
+                        "insert": "Escalation Trendline"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left",
+                        "top"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "text_22": {
+            "actions": [],
+            "name": "text_22",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "bottom",
+                        "left",
+                        "right"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "metric_8": {
+            "actions": [],
+            "name": "metric_8",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Escalated_Cases_Cases_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_7": {
+            "actions": [],
+            "name": "metric_7",
+            "parameters": {
+                "metricOption": {
+                    "layout": {
+                        "componentVisibility": {
+                            "title": true,
+                            "details": true,
+                            "value": true,
+                            "comparison": false,
+                            "chart": false,
+                            "insights": false
+                        }
+                    },
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Avg_Time_to_1st_Close_Hours_Cases_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_6": {
+            "actions": [],
+            "name": "metric_6",
+            "parameters": {
+                "metricOption": {
+                    "layout": {
+                        "componentVisibility": {
+                            "title": true,
+                            "details": true,
+                            "comparison": true,
+                            "chart": false,
+                            "insights": false
+                        }
+                    },
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "First_Contact_Resolution_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_5": {
+            "actions": [],
+            "name": "metric_5",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Avg_Time_to_Close_Cases_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_4": {
+            "actions": [],
+            "name": "metric_4",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Total_Cases_Closed_Cases_mtc"
+            },
+            "type": "metric"
+        },
+        "toggle_2": {
+            "actions": [],
+            "label": "DayWeekMonth",
+            "name": "toggle_2",
+            "parameters": {
+                "defaultStyle": {
+                    "fontColor": "#0250D9",
+                    "textStyle": []
+                },
+                "parameterName": "DayWeekMonth_prm",
+                "selectedStyle": {
+                    "backgroundColor": "#0250D9",
+                    "fontColor": "#FFFFFF",
+                    "textStyle": []
+                },
+                "textStyle": {
+                    "alignmentX": "center",
+                    "alignmentY": "center",
+                    "fontSize": 14
+                },
+                "viewType": "toggle",
+                "widgetStyle": {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#5C5C5C",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "parameter"
+        },
+        "visualization_12": {
+            "actions": [],
+            "name": "visualization_12",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Volume_by_Case_Origin.Id}",
+                "name": "${App.Visualizations.Case_Volume_by_Case_Origin.Name}"
+            },
+            "type": "visualization"
+        },
+        "button_10": {
+            "actions": [
+                {
+                    "actionType": "navigate",
+                    "eventType": "click",
+                    "parameters": {
+                        "destination": {
+                            "target": "7bbc9ccd-126a-4dd5-b589-b6cb0964773a",
+                            "type": "page"
+                        }
+                    }
+                }
+            ],
+            "name": "button_10",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "First Contact Resolution",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#747474",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#181818",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "visualization_11": {
+            "actions": [],
+            "name": "visualization_11",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Satisfaction_Score_by_Priority.Id}",
+                "name": "${App.Visualizations.Case_Satisfaction_Score_by_Priority.Name}"
+            },
+            "type": "visualization"
+        },
+        "button_11": {
+            "actions": [],
+            "name": "button_11",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Escalation",
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#0176D3",
+                    "borderEdges": [
+                        "bottom"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#0176D3",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        },
+        "visualization_10": {
+            "actions": [],
+            "name": "visualization_10",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Case_Satisfaction_Score_by_Case_Origin.Id}",
+                "name": "${App.Visualizations.Case_Satisfaction_Score_by_Case_Origin.Name}"
+            },
+            "type": "visualization"
+        },
+        "metric_1": {
+            "actions": [],
+            "name": "metric_1",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Total_Cases_Cases_mtc"
+            },
+            "type": "metric"
+        },
+        "button_12": {
+            "actions": [],
+            "name": "button_12",
+            "parameters": {
+                "alignmentX": "center",
+                "alignmentY": "center",
+                "fontSize": 16,
+                "text": "Case CSAT Analysis",
+                "widgetStyle": {
+                    "backgroundColor": "#f3f3f3",
+                    "borderColor": "#5293F4",
+                    "borderEdges": [
+                        "bottom"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 2,
+                    "fontColor": "#0176D3",
+                    "textStyle": []
+                }
+            },
+            "type": "button"
+        }
+    },
+    "workspaceIdOrApiName": "${App.Workspaces.ITSMAnalytics.Name}"
+}

@@ -1,0 +1,187 @@
+{
+    "dataSource": {
+        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+        "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+        "type": "SemanticModel"
+    },
+    "fields": {
+        "F3": {
+            "displayCategory": "Continuous",
+            "fieldName": "CSAT_Case_clc",
+            "function": "Sum",
+            "label": "Case CSAT",
+            "role": "Measure",
+            "type": "Field"
+        },
+        "F11": {
+            "displayCategory": "Continuous",
+            "fieldName": "Day_Week_Month_Selector_clc",
+            "role": "Dimension",
+            "type": "Field"
+        },
+        "F18": {
+            "displayCategory": "Continuous",
+            "fieldName": "Day_Week_Month_Selector_clc",
+            "label": "Time Period",
+            "role": "Dimension",
+            "type": "Field"
+        }
+    },
+    "interactions": [],
+    "label": "Case CSAT Score Trendline",
+    "view": {
+        "label": "default",
+        "name": "Case_CSAT_Score_Trendline1_default",
+        "viewSpecification": {
+            "filters": [],
+            "sortOrders": {
+                "columns": [],
+                "fields": {},
+                "rows": []
+            }
+        }
+    },
+    "visualSpecification": {
+        "columns": [
+            "F18"
+        ],
+        "forecasts": {},
+        "legends": {},
+        "marks": {
+            "ALL": {
+                "encodings": [
+                    {
+                        "fieldKey": "F11",
+                        "type": "Detail"
+                    }
+                ],
+                "isAutomatic": false,
+                "stack": {
+                    "isAutomatic": true,
+                    "isStacked": false
+                },
+                "type": "Line"
+            }
+        },
+        "measureValues": [],
+        "mode": "Visualization",
+        "referenceLines": {},
+        "rows": [
+            "F3"
+        ],
+        "style": {
+            "axis": {
+                "F18": {
+                    "isVisible": true,
+                    "range": {
+                        "includeZero": true,
+                        "type": "Auto"
+                    },
+                    "scale": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "NumberShort"
+                            }
+                        }
+                    },
+                    "ticks": {
+                        "majorTicks": {
+                            "type": "Auto"
+                        },
+                        "minorTicks": {
+                            "type": "Auto"
+                        }
+                    },
+                    "titleText": "Time Period"
+                },
+                "F3": {
+                    "isVisible": true,
+                    "range": {
+                        "includeZero": true,
+                        "type": "Auto"
+                    },
+                    "scale": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "NumberShort"
+                            }
+                        }
+                    },
+                    "ticks": {
+                        "majorTicks": {
+                            "type": "Auto"
+                        },
+                        "minorTicks": {
+                            "type": "Auto"
+                        }
+                    },
+                    "titleText": "  Case CSAT"
+                }
+            },
+            "fieldLabels": {
+                "columns": {
+                    "showLabels": true
+                },
+                "rows": {
+                    "showLabels": true
+                }
+            },
+            "fit": "Standard",
+            "headers": {},
+            "marks": {
+                "ALL": {
+                    "color": {
+                        "color": ""
+                    },
+                    "label": {
+                        "canOverlapLabels": false,
+                        "marksToLabel": {
+                            "type": "All"
+                        },
+                        "showMarkLabels": false
+                    },
+                    "range": {
+                        "reverse": false
+                    }
+                }
+            },
+            "panes": {
+                "F3": {
+                    "defaults": {
+                        "format": {
+                            "numberFormatInfo": {
+                                "decimalPlaces": 2,
+                                "displayUnits": "Auto",
+                                "includeThousandSeparator": true,
+                                "negativeValuesFormat": "Auto",
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "Number"
+                            }
+                        }
+                    }
+                }
+            },
+            "referenceLines": {},
+            "showDataPlaceholder": false,
+            "title": {
+                "isVisible": true
+            }
+        }
+    },
+    "workspace": {
+       "name": "${App.Workspaces.ITSMAnalytics.Name}"
+    }
+}

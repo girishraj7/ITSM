@@ -1,0 +1,1311 @@
+{
+    "description": "ITSM Knowledge Analytics Dashboard",
+    "label": "ITSM Knowledge Analytics",
+    "name": "ITSMKnowledgeAnalytics",
+    "layouts": [
+        {
+            "columnCount": 76,
+            "name": "default",
+            "pages": [
+                {
+                    "label": "Page 1",
+                    "name": "315e42b1-4596-40a7-bec6-10942dd6b1e8",
+                    "widgets": [
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_1",
+                            "row": 1,
+                            "rowspan": 12
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 18,
+                            "name": "list_2",
+                            "row": 15,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 19,
+                            "column": 37,
+                            "name": "list_3",
+                            "row": 15,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 57,
+                            "name": "list_4",
+                            "row": 15,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 16,
+                            "column": 1,
+                            "name": "list_5",
+                            "row": 19,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 18,
+                            "name": "list_7",
+                            "row": 19,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 19,
+                            "column": 37,
+                            "name": "list_8",
+                            "row": 19,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 1,
+                            "name": "metric_1",
+                            "row": 23,
+                            "rowspan": 20
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 20,
+                            "name": "metric_2",
+                            "row": 23,
+                            "rowspan": 20
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 39,
+                            "name": "metric_3",
+                            "row": 23,
+                            "rowspan": 20
+                        },
+                        {
+                            "colspan": 17,
+                            "column": 58,
+                            "name": "metric_4",
+                            "row": 23,
+                            "rowspan": 20
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 1,
+                            "name": "metric_5",
+                            "row": 44,
+                            "rowspan": 10
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 20,
+                            "name": "metric_6",
+                            "row": 44,
+                            "rowspan": 10
+                        },
+                        {
+                            "colspan": 18,
+                            "column": 39,
+                            "name": "metric_7",
+                            "row": 44,
+                            "rowspan": 10
+                        },
+                        {
+                            "colspan": 17,
+                            "column": 58,
+                            "name": "metric_8",
+                            "row": 44,
+                            "rowspan": 10
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_2",
+                            "row": 55,
+                            "rowspan": 56
+                        },
+                        {
+                            "colspan": 34,
+                            "column": 40,
+                            "name": "visualization_2",
+                            "row": 60,
+                            "rowspan": 22
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "container_3",
+                            "row": 113,
+                            "rowspan": 29
+                        },
+                        {
+                            "colspan": 32,
+                            "column": 2,
+                            "name": "visualization_3",
+                            "row": 118,
+                            "rowspan": 22
+                        },
+                        {
+                            "colspan": 20,
+                            "column": 2,
+                            "name": "text_1",
+                            "row": 56,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 39,
+                            "column": 35,
+                            "name": "visualization_4",
+                            "row": 118,
+                            "rowspan": 22
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_2",
+                            "row": 113,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "visualization_5",
+                            "row": 177,
+                            "rowspan": 25
+                        },
+                        {
+                            "colspan": 74,
+                            "column": 1,
+                            "name": "visualization_6",
+                            "row": 147,
+                            "rowspan": 25
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 1,
+                            "name": "text_3",
+                            "row": 143,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 35,
+                            "column": 2,
+                            "name": "visualization_1",
+                            "row": 60,
+                            "rowspan": 22
+                        },
+                        {
+                            "colspan": 72,
+                            "column": 2,
+                            "name": "visualization_7",
+                            "row": 85,
+                            "rowspan": 24
+                        },
+                        {
+                            "colspan": 16,
+                            "column": 1,
+                            "name": "list_1",
+                            "row": 15,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 31,
+                            "column": 2,
+                            "name": "text_4",
+                            "row": 1,
+                            "rowspan": 5
+                        },
+                        {
+                            "colspan": 38,
+                            "column": 2,
+                            "name": "text_5",
+                            "row": 6,
+                            "rowspan": 3
+                        },
+                        {
+                            "colspan": 34,
+                            "column": 2,
+                            "name": "text_6",
+                            "row": 9,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 59,
+                            "name": "list_6",
+                            "row": 56,
+                            "rowspan": 4
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 2,
+                            "name": "text_7",
+                            "row": 116,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 35,
+                            "name": "text_8",
+                            "row": 116,
+                            "rowspan": 2
+                        },
+                        {
+                            "colspan": 15,
+                            "column": 1,
+                            "name": "text_9",
+                            "row": 173,
+                            "rowspan": 3
+                        }
+                    ]
+                }
+            ],
+            "rowHeight": 12,
+            "style": {
+                "backgroundColor": "#F3F3F3",
+                "cellSpacingX": 2,
+                "cellSpacingY": 2,
+                "gutterColor": "#f3f3f3"
+            }
+        }
+    ],
+    "style": {
+        "widgetStyle": {
+            "backgroundColor": "#ffffff",
+            "borderColor": "#cccccc",
+            "borderEdges": [],
+            "borderRadius": 0,
+            "borderWidth": 1
+        }
+    },
+    "widgets": {
+        "visualization_2": {
+            "actions": [],
+            "name": "visualization_2",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Objects_with_Knowledge_Interactions.Id}",
+                "name": "${App.Visualizations.Objects_with_Knowledge_Interactions.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_1": {
+            "actions": [],
+            "name": "visualization_1",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Engagements_and_Attachments_Trendline.Id}",
+                "name": "${App.Visualizations.Engagements_and_Attachments_Trendline.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_7": {
+            "actions": [],
+            "name": "visualization_7",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Avg_Handle_Time_Trend.Id}",
+                "name": "${App.Visualizations.Avg_Handle_Time_Trend.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_4": {
+            "actions": [],
+            "name": "visualization_4",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Engagement_by_Context.Id}",
+                "name": "${App.Visualizations.Engagement_by_Context.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_3": {
+            "actions": [],
+            "name": "visualization_3",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Engagement_by_UserType.Id}",
+                "name": "${App.Visualizations.Engagement_by_UserType.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_6": {
+            "actions": [],
+            "name": "visualization_6",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Knowledge_Articles_Detail_Table.Id}",
+                "name": "${App.Visualizations.Knowledge_Articles_Detail_Table.Name}"
+            },
+            "type": "visualization"
+        },
+        "visualization_5": {
+            "actions": [],
+            "name": "visualization_5",
+            "parameters": {
+                "legendPosition": "Right",
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.Visualizations.Knowledge_User_Table.Id}",
+                "name": "${App.Visualizations.Knowledge_User_Table.Name}"
+            },
+            "type": "visualization"
+        },
+        "container_1": {
+            "actions": [],
+            "name": "container_1",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#F8FBFF",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "container_2": {
+            "actions": [],
+            "name": "container_2",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "container_3": {
+            "actions": [],
+            "name": "container_3",
+            "parameters": {
+                "widgetStyle": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "type": "container"
+        },
+        "list_2": {
+            "actions": [],
+            "label": "Article View Context",
+            "name": "list_2",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Knowledge_Article_Engagement_Article_View_Context",
+                    "objectName": "Knowledge_Engagements_with_Linked_Knowledge_lv",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_3": {
+            "actions": [],
+            "name": "text_3",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Detailed Table"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_1": {
+            "actions": [],
+            "label": "Created Date",
+            "name": "list_1",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "DateTime",
+                    "fieldName": "Created_Date",
+                    "objectName": "Knowledge_Engagements_with_Linked_Knowledge_lv",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_2": {
+            "actions": [],
+            "name": "text_2",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Data Explorer Distribution"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "list_4": {
+            "actions": [],
+            "label": "Knowledge Article User Type",
+            "name": "list_4",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Knowledge_Article_User_Type",
+                    "objectName": "Knowledge_Engagements_with_Linked_Knowledge_lv",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_5": {
+            "actions": [],
+            "dynamicTokens": {
+                "token_0": {
+                    "id": "1UBUA00000005nh4AA",
+                    "label": "Knowledge_Engagement_Change_Text_Direction_clc",
+                    "name": "token_0",
+                    "source": {
+                        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                    },
+                    "tokenSpec": {
+                        "fieldType": "Dimension",
+                        "fieldName": "Knowledge_Engagement_Change_Text_Direction_clc"
+                    },
+                    "type": "query"
+                }
+            },
+            "name": "text_5",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Heads up. Your current Total Engagement is "
+                    },
+                    {
+                        "attributes": {
+                            "size": "20px"
+                        },
+                        "insert": {
+                            "token": {
+                                "name": "token_0",
+                                "label": "Knowledge_Engagement_Change_Text_Direction_clc"
+                            }
+                        }
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#F8FBFF",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_3": {
+            "actions": [],
+            "label": "Language",
+            "name": "list_3",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Language",
+                    "objectName": "Knowledge_Article_Version",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_4": {
+            "actions": [],
+            "name": "text_4",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "42px"
+                        },
+                        "insert": "Knowledge Analytics"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#F8FBFF",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_6": {
+            "actions": [],
+            "label": "WeekMonthQuarter",
+            "name": "list_6",
+            "parameters": {
+                "isLabelHidden": false,
+                "parameterName": "WeekMonthQuarter_prm",
+                "viewType": "list"
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "parameter"
+        },
+        "text_7": {
+            "actions": [],
+            "name": "text_7",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": "Engagement by User Type"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "list_5": {
+            "actions": [],
+            "label": "Knowledge Article Version",
+            "name": "list_5",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Knowledge_Article_Version",
+                    "objectName": "Knowledge_Article_Category",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_6": {
+            "actions": [],
+            "dynamicTokens": {
+                "token_0": {
+                    "id": "1UBUA00000005m54AA",
+                    "label": "Knowledge_Engagement_Change_Text_Direction_clc",
+                    "name": "token_0",
+                    "source": {
+                        "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                    },
+                    "tokenSpec": {
+                        "fieldType": "Dimension",
+                        "fieldName": "Knowledge_Engagement_Change_Text_Direction_clc",
+                        "noResultValue": "NA"
+                    },
+                    "type": "query"
+                }
+            },
+            "name": "text_6",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": "Total Engagement has "
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": {
+                            "token": {
+                                "name": "token_0",
+                                "label": "Knowledge_Engagement_Change_Text_Direction_clc"
+                            }
+                        }
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": "  by  "
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": {
+                            "token": {
+                                "name": "token_0",
+                                "label": "UserAgg(Knowledge_Engagement_Change_Banner_clc)"
+                            }
+                        }
+                    },
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": " compared to last month."
+                    },
+                    {
+                        "insert": "\n\n\n\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#F8FBFF",
+                    "borderColor": "#CA0F0F",
+                    "borderEdges": [
+                        "left"
+                    ],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_8": {
+            "actions": [],
+            "label": "Source Reference Object",
+            "name": "list_8",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "Source_Reference_Object",
+                    "objectName": "Knowledge_Engagements_with_Linked_Knowledge_lv",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_9": {
+            "actions": [],
+            "name": "text_9",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Knowledge Users"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "type": "text"
+        },
+        "list_7": {
+            "actions": [],
+            "label": "Agent Name",
+            "name": "list_7",
+            "parameters": {
+                "filterOption": {
+                    "dataType": "Text",
+                    "fieldName": "User_Full_Name",
+                    "objectName": "Knowledge_Article_Version_User_lv",
+                    "selectionType": "multiple"
+                },
+                "isLabelHidden": false,
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "viewType": "list",
+                "widgetStyle": {
+                    "backgroundColor": "#F3F3F3",
+                    "borderColor": "#cccccc",
+                    "borderEdges": [],
+                    "borderRadius": 0,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "id": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}",
+                "name": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}"
+            },
+            "type": "filter"
+        },
+        "text_8": {
+            "actions": [],
+            "name": "text_8",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "background": "transparent",
+                            "color": "#000000"
+                        },
+                        "insert": "Engagement by Context"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "text_1": {
+            "actions": [],
+            "name": "text_1",
+            "parameters": {
+                "content": [
+                    {
+                        "attributes": {
+                            "color": "#000000",
+                            "size": "20px"
+                        },
+                        "insert": "Data Explorer Trend"
+                    },
+                    {
+                        "attributes": {
+                            "align": "left"
+                        },
+                        "insert": "\n"
+                    }
+                ],
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                }
+            },
+            "type": "text"
+        },
+        "metric_8": {
+            "actions": [],
+            "name": "metric_8",
+            "parameters": {
+                "metricOption": {
+                    "layout": {
+                        "componentVisibility": {
+                            "insights": false
+                        }
+                    },
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Object_Attachment_Rate_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_7": {
+            "actions": [],
+            "name": "metric_7",
+            "parameters": {
+                "metricOption": {
+                    "layout": {
+                        "componentVisibility": {
+                            "insights": false
+                        }
+                    },
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Avg_Handle_Time_Savings_Knowledge_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_6": {
+            "actions": [],
+            "name": "metric_6",
+            "parameters": {
+                "metricOption": {
+                    "layout": {
+                        "componentVisibility": {
+                            "insights": false
+                        }
+                    },
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Objects_Closed_with_Knowledge_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_5": {
+            "actions": [],
+            "name": "metric_5",
+            "parameters": {
+                "metricOption": {
+                    "layout": {
+                        "componentVisibility": {
+                            "insights": false
+                        }
+                    },
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Objects_wo_Knowledge_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_4": {
+            "actions": [],
+            "name": "metric_4",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 8,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Engaged_Articles_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_3": {
+            "actions": [],
+            "name": "metric_3",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Total_Engagements_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_2": {
+            "actions": [],
+            "name": "metric_2",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Total_Unique_Viewers_mtc"
+            },
+            "type": "metric"
+        },
+        "metric_1": {
+            "actions": [],
+            "name": "metric_1",
+            "parameters": {
+                "metricOption": {
+                    "layout": {},
+                    "sdmApiName": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Name}",
+                    "sdmId": "${App.SemanticModels.ITSMAnalyticsSemanticModel.Id}"
+                },
+                "receiveFilterSource": {
+                    "filterMode": "all",
+                    "widgetIds": []
+                },
+                "widgetStyle": {
+                    "borderColor": "#cccccc",
+                    "borderEdges": [
+                        "all"
+                    ],
+                    "borderRadius": 12,
+                    "borderWidth": 1
+                }
+            },
+            "source": {
+                "name": "Total_Articles_Views_mtc"
+            },
+            "type": "metric"
+        }
+    },
+    "workspaceIdOrApiName": "${App.Workspaces.ITSMAnalytics.Name}"
+}
